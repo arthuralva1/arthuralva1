@@ -29,13 +29,15 @@
 ```bash
 ┌──[ SYSTEM PROFILE ]──────────────────────────┐
 │                                              │
-│  Name       : Arthur Henry Alvarenga         │
-│  Username   : arthuralva1                    │
-│  Role       : Computer Science Student       │
-│  Focus      : Backend Development            │
-│  Languages  : Python | Java                  │
-│  Database   : SQL                            │
-│  Status     : Always Learning                │
+│  Name        : Arthur Henry Alvarenga        │
+│  Username    : arthuralva1                   │
+│  Role        : Computer Science Student      │
+│  Focus       : Backend Development           │
+│  Languages   : Python | Java                 │
+│  Concepts    : Object-Oriented Programming   │
+│  Database    : SQL                           │
+│  Environment : Linux | Pop!_OS               │
+│  Status      : Always Learning               │
 │                                              │
 └──────────────────────────────────────────────┘
 ```
@@ -49,7 +51,7 @@ I'm a Computer Science student passionate about technology, programming and soft
 - 🤖 Using Artificial Intelligence as a development tool to support learning and problem-solving.
 - 🚀 Interested in building practical applications and solving real-world problems.
 
-> "Learn. Build. Improve. Repeat."
+> "Learn. Build. Evolve. Conquer."
 
 ---
 
@@ -66,6 +68,24 @@ I'm a Computer Science student passionate about technology, programming and soft
 ### Tools & Environment
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+
+---
+
+### 🤖 Artificial Intelligence
+
+<img src="https://img.shields.io/badge/AI%20ASSISTED%20DEVELOPMENT-0D1117?style=for-the-badge&logo=openai&logoColor=00D9FF" alt="AI Assisted Development" height="35" />
+
+</div>
+
+I use Artificial Intelligence as a tool to support my software development journey.
+
+- Exploring ideas and possible solutions.
+- Understanding programming concepts and code.
+- Debugging and problem-solving.
+- Improving productivity and development workflows.
+- Continuously learning and strengthening my programming skills.
+
+> "AI assists. Knowledge leads."
 
 ---
 
@@ -94,13 +114,13 @@ The goal is to build a practical system to register, list, search and manage cus
 ```bash
 arthuralva1@developer:~$ cat roadmap.txt
 
-[+] Programming fundamentals
-[+] Python practice
+[✓] Programming fundamentals
+[✓] Python practice
 [~] Java development
 [~] SQL and relational databases
-[~] Object-oriented programming
+[✓] Object-oriented programming
 [~] Git and GitHub workflow
-[ ] REST API development
+[✓] REST API development
 [ ] Software architecture
 [ ] Advanced backend development
 [ ] Publishing real-world projects
@@ -114,9 +134,10 @@ arthuralva1@developer:~$ _
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=arthuralva1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9)
+<img width="49%" src="https://gitshine.com/api?username=arthuralva1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" alt="GitHub Stats" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arthuralva1&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9)
+<img width="49%" src="https://gitshine.com/api/top-langs/?username=arthuralva1&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Top Languages" />
+
 </div>
 
 ---
